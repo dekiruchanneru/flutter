@@ -1,7 +1,7 @@
 {
   "name": "sample (Flutter web)",
   "user": "ubuntu",
-  "install": "flutter pub get",
+  "install": "bash .cursor/install.sh",
   "terminals": [
     {
       "name": "web-server",
