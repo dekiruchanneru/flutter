@@ -1,0 +1,17 @@
+{
+  "name": "sample (Flutter web)",
+  "user": "ubuntu",
+  "install": "flutter pub get",
+  "terminals": [
+    {
+      "name": "web-server",
+      "command": "flutter run -d web-server --web-port 8080 --web-hostname 0.0.0.0"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Flutter web app",
+      "port": 8080
+    }
+  ]
+}
